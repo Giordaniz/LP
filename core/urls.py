@@ -6,5 +6,5 @@ router = DefaultRouter()
 router.register('lps', LpViewSet, basename= 'lp')
 
 urlpatterns = [
-    path('', include(router.urls)),
+    path("api/", include(router.urls)),
 ]

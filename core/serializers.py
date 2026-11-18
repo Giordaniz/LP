@@ -4,4 +4,4 @@ from .models import Lp
 class LpSerializer(serializers.ModelSerializer):
     class Meta:
         model = Lp
-        fields = '__all__'
+        fields = ["id", "Nome", "Artista", "Genêro", "Faixas", "País", "Lançamento"]

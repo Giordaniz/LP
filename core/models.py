@@ -8,5 +8,5 @@ class Lp(models.Model):
     País = models.CharField(max_length=100)
     Lançamento = models.DateField()
     def __str__(self):
-        return self.titulo
+        return self.Nome
 
