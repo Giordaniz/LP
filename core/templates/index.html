@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>~*~ DISCOGAMIA ~*~ discos underground</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23000' stroke='%23c00' stroke-width='4'/%3E%3Ccircle cx='50' cy='50' r='16' fill='%23c00'/%3E%3Ccircle cx='50' cy='50' r='4' fill='%23000'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0; padding: 10px;
+  background-color: #000;
+  background-image:
+    radial-gradient(#fff 1px, transparent 1.4px),
+    radial-gradient(#a00 1px, transparent 1.4px),
+    radial-gradient(#555 1px, transparent 1.4px);
+  background-size: 97px 83px, 61px 47px, 37px 29px;
+  background-position: 0 0, 23px 31px, 11px 7px;
+  color: #bdbdbd;
+  font: 13px/1.55 Verdana, Tahoma, sans-serif;
+}
+body::after {
+  content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 50;
+  background: repeating-linear-gradient(transparent 0 2px, rgba(0,0,0,.28) 2px 3px);
+}
+a, .lnk { color: #ff3b3b; }
+.lnk { background: none; border: 0; padding: 0; font: inherit; text-decoration: underline; cursor: pointer; text-align: left; }
+a:hover, .lnk:hover { color: #ffff00; }
+.lnk:focus-visible, button:focus-visible, input:focus-visible { outline: 2px dashed #ff0; outline-offset: 2px; }
+
+#page { max-width: 1060px; margin: 0 auto; }
+.box { background: #0a0a0a; border: 2px solid; border-color: #777 #222 #222 #777; margin-bottom: 10px; }
+.bt {
+  background: linear-gradient(#8a0000, #240000); color: #fff;
+  font-weight: bold; padding: 2px 8px; border-bottom: 1px solid #000;
+}
+.pad { padding: 8px 10px; }
+
+.obras {
+  height: 18px; margin-bottom: 8px;
+  background: repeating-linear-gradient(-45deg, #ffd400 0 14px, #111 14px 28px);
+  border: 1px solid #000;
+}
+.mq { overflow: hidden; white-space: nowrap; border: 1px solid #600; background: #120000; color: #ff4d4d; margin-bottom: 10px; }
+.mq span { display: inline-block; padding: 2px 0 2px 100%; animation: mq 38s linear infinite; }
+@keyframes mq { to { transform: translateX(-100%); } }
+
+.top { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 6px 22px; padding: 14px 10px; text-align: center; }
+.top svg { width: 124px; height: 124px; flex: none; }
+.top .spin { transform-origin: 62px 62px; animation: spin 3.2s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.logo {
+  font-family: "Black Ops One", Impact, "Arial Black", sans-serif;
+  font-weight: 400; font-size: clamp(2.4rem, 9vw, 4.6rem); line-height: 1;
+  color: #e60000; letter-spacing: 2px;
+  text-shadow: 0 0 10px #f00, 3px 3px 0 #300;
+}
+.sub { margin: 6px 0 0; color: #ddd; font-family: "Courier New", monospace; font-size: 1rem; }
+.blink { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { visibility: hidden; } }
+.hr { height: 3px; border: 0; margin: 8px 0; background: linear-gradient(90deg, #000, #c00, #fff, #c00, #000); }
+
+.cols { display: grid; grid-template-columns: 216px 1fr; gap: 10px; align-items: start; }
+.side .box { margin-bottom: 10px; }
+input[type=text], input[type=search] {
+  width: 100%; background: #000; color: #0f0; border: 2px inset #555;
+  font: 13px "Courier New", monospace; padding: 4px 6px;
+}
+.btn {
+  margin-top: 6px; background: #c0c0c0; color: #000; font: bold 12px Verdana, sans-serif;
+  border: 2px solid; border-color: #fff #404040 #404040 #fff; padding: 2px 12px; cursor: pointer;
+}
+.btn:active { border-color: #404040 #fff #fff #404040; }
+.list { max-height: 270px; overflow-y: auto; padding: 6px 8px; scrollbar-color: #900 #111; }
+.list li { margin: 0; list-style: none; }
+.list { margin: 0; }
+.list .on { color: #ffff00; font-weight: bold; text-decoration: none; }
+.n { color: #777; font-size: 11px; }
+.limpar { display: block; margin-top: 6px; color: #fc0; }
+
+.stat { font: 12px "Courier New", monospace; color: #9a9a9a; margin: 0 0 6px; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; min-width: 720px; }
+th {
+  background: linear-gradient(#5a0000, #1a0000); color: #fff; text-align: left;
+  border: 1px solid #000; padding: 0;
+}
+th .lnk { display: block; width: 100%; padding: 4px 8px; color: #fff; text-decoration: none; font-weight: bold; }
+th .lnk:hover { color: #ff0; background: #400; }
+td { padding: 4px 8px; border-bottom: 1px solid #1d1d1d; vertical-align: top; }
+tbody tr:nth-child(odd) { background: #0a0a0a; }
+tbody tr:nth-child(even) { background: #150000; }
+tbody tr:hover { background: #2b0000; }
+td.t { color: #fff; font-weight: bold; }
+td.num { text-align: right; font-family: "Courier New", monospace; white-space: nowrap; }
+td.ano { color: #0f0; font-family: "Courier New", monospace; }
+.new { color: #ff0; font-weight: bold; font-size: 11px; animation: blink .8s steps(1) infinite; }
+.flash { animation: flash .5s steps(1) 4; }
+@keyframes flash { 50% { background: #ffd400; color: #000; } }
+.vazio { padding: 22px; text-align: center; color: #f55; font-family: "Courier New", monospace; }
+
+footer { text-align: center; padding: 10px; font-size: 12px; }
+.cont { display: inline-flex; gap: 2px; margin: 4px 0 8px; }
+.cont i {
+  font: normal bold 18px "Courier New", monospace; color: #0f0; background: #010;
+  border: 1px solid #0a0; padding: 0 5px;
+}
+.selos { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 8px 0; }
+.selo {
+  width: 88px; height: 31px; display: grid; place-items: center; text-align: center;
+  font: bold 10px/1.1 Verdana, sans-serif; color: #000; border: 2px solid; border-color: #fff #444 #444 #fff;
+}
+
+.acoes { white-space: nowrap; }
+.mini {
+  background: #c0c0c0; color: #000; font: bold 11px Verdana, sans-serif;
+  border: 2px solid; border-color: #fff #404040 #404040 #fff; padding: 0 6px; cursor: pointer;
+}
+.mini:active { border-color: #404040 #fff #fff #404040; }
+.mini.del { color: #b00000; }
+.aviso { margin: 0 0 6px; font: 12px "Courier New", monospace; color: #0f0; border: 1px dashed #0a0; padding: 3px 6px; }
+.aviso.erro { color: #ff5555; border-color: #a00; }
+dialog {
+  padding: 0; width: min(92vw, 420px);
+  border: 2px solid; border-color: #fff #404040 #404040 #fff;
+  background: #c0c0c0; color: #000; font: 13px Verdana, Tahoma, sans-serif;
+}
+dialog::backdrop { background: rgba(0,0,0,.78); }
+.jt { background: linear-gradient(90deg, #8a0000, #e60000); color: #fff; font-weight: bold; padding: 3px 8px; }
+.jc { padding: 12px; display: grid; gap: 8px; }
+.jc label { display: grid; gap: 2px; font-weight: bold; }
+.jc label small { font-weight: normal; color: #444; }
+.jc input {
+  width: 100%; background: #fff; color: #000; border: 2px inset #777;
+  padding: 4px 6px; font: 13px "Courier New", monospace;
+}
+.jc .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.jb { display: flex; gap: 8px; justify-content: flex-end; margin-top: 4px; }
+.jb .btn { margin-top: 0; }
+.erros { background: #fff; color: #b00000; border: 2px inset #777; padding: 6px 8px; font-size: 12px; }
+
+@media (max-width: 760px) {
+  .cols { grid-template-columns: 1fr; }
+  .list { max-height: 160px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mq span { animation: none; padding-left: 6px; white-space: normal; }
+  .top .spin, .blink, .new, .flash { animation: none; }
+}
+</style>
+</head>
+<body>
+<div id="page">
+
+  <div class="obras" role="presentation"></div>
+  <div class="mq" aria-hidden="true"><span id="mq">*** bem-vindo a DISCOGAMIA *** carregando acervo ***</span></div>
+
+  <div class="box">
+    <div class="top">
+      <svg viewBox="0 0 124 124" role="img" aria-label="Disco de vinil">
+        <g class="spin">
+          <circle cx="62" cy="62" r="58" fill="#050505" stroke="#c00" stroke-width="3"/>
+          <circle cx="62" cy="62" r="48" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+          <circle cx="62" cy="62" r="40" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+          <circle cx="62" cy="62" r="32" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+          <path d="M62 62 L62 4 A58 58 0 0 1 112 33 Z" fill="rgba(255,255,255,.07)"/>
+          <circle cx="62" cy="62" r="20" fill="#c00"/>
+          <text x="62" y="66" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="13" fill="#000">B</text>
+          <circle cx="62" cy="62" r="3" fill="#000"/>
+        </g>
+      </svg>
+      <div>
+        <div class="logo">DISCOGAMIA</div>
+        <p class="sub">&gt;&gt; discos pra ouvir no escuro <span class="blink">_</span></p>
+      </div>
+      <svg viewBox="0 0 124 124" role="presentation" aria-hidden="true">
+        <g class="spin" style="animation-direction: reverse">
+          <circle cx="62" cy="62" r="58" fill="#050505" stroke="#c00" stroke-width="3"/>
+          <circle cx="62" cy="62" r="48" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+          <circle cx="62" cy="62" r="40" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+          <circle cx="62" cy="62" r="32" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+          <path d="M62 62 L62 4 A58 58 0 0 1 112 33 Z" fill="rgba(255,255,255,.07)"/>
+          <circle cx="62" cy="62" r="20" fill="#eee"/>
+          <text x="62" y="66" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="13" fill="#000">A</text>
+          <circle cx="62" cy="62" r="3" fill="#000"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+
+  <div class="cols">
+    <aside class="side">
+      <div class="box">
+        <div class="bt">:: buscar ::</div>
+        <div class="pad">
+          <label for="q">álbum, artista ou país:</label>
+          <input id="q" type="search" autocomplete="off">
+          <button class="btn" id="rand" type="button">disco aleatório</button>
+        </div>
+      </div>
+      <div class="box">
+        <div class="bt">:: gerenciar ::</div>
+        <div class="pad"><button class="btn" id="novo" type="button">+ adicionar disco</button></div>
+      </div>
+      <div class="box">
+        <div class="bt">:: gêneros ::</div>
+        <ul class="list" id="generos"><li>carregando...</li></ul>
+      </div>
+      <div class="box">
+        <div class="bt">:: décadas ::</div>
+        <ul class="list" id="decadas" style="max-height:none"><li>carregando...</li></ul>
+      </div>
+    </aside>
+
+    <main>
+      <div class="box">
+        <div class="bt">:: acervo ::</div>
+        <div class="pad">
+          <p class="stat" id="stat">conectando ao banco de dados...</p>
+          <p class="aviso" id="aviso" hidden></p>
+          <div class="tablewrap">
+            <table>
+              <thead>
+                <tr>
+                  <th style="width:44px"><button class="lnk" data-k="i">#</button></th>
+                  <th><button class="lnk" data-k="nome">álbum</button></th>
+                  <th><button class="lnk" data-k="artista">artista</button></th>
+                  <th><button class="lnk" data-k="genero">gênero</button></th>
+                  <th><button class="lnk" data-k="pais">país</button></th>
+                  <th style="width:70px"><button class="lnk" data-k="ano">ano</button></th>
+                  <th style="width:70px"><button class="lnk" data-k="faixas">faixas</button></th>
+                  <th style="width:96px">ações</th>
+                </tr>
+              </thead>
+              <tbody id="rows"></tbody>
+            </table>
+          </div>
+          <div class="vazio" id="vazio" hidden></div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <footer class="box">
+    <hr class="hr">
+    <div>você é o visitante número</div>
+    <div class="cont" id="cont" aria-label="contador de visitas"></div>
+    <div class="selos" aria-hidden="true">
+      <span class="selo" style="background:#ffd400">feito no<br>BLOCO DE NOTAS</span>
+      <span class="selo" style="background:#0c0">SEM<br>COOKIES</span>
+      <span class="selo" style="background:#c0c0c0">800 x 600<br>RECOMENDADO</span>
+      <span class="selo" style="background:#e60000;color:#fff">NETSCAPE<br>NOW!</span>
+    </div>
+    <div>© 2005-2026 DISCOGAMIA. Todos os discos reservados. Não pise no vinil.</div>
+  </footer>
+</div>
+
+<dialog id="dlg" aria-labelledby="dtitulo">
+  <form id="form" novalidate>
+    <div class="jt"><span id="dtitulo">novo disco</span></div>
+    <div class="jc">
+      <div class="erros" id="erros" role="alert" hidden></div>
+      <label>álbum <input name="nome" type="text" maxlength="200" required></label>
+      <label>artista <input name="artista" type="text" maxlength="200" required></label>
+      <label>gênero <small>(mais de um? separe com /)</small> <input name="genero" type="text" maxlength="100" required></label>
+      <div class="duo">
+        <label>país <input name="pais" type="text" maxlength="100" required></label>
+        <label>ano <input name="ano" type="number" min="1850" max="2100" required></label>
+      </div>
+      <label>faixas <input name="faixas" type="number" min="1" max="500" required></label>
+      <div class="jb">
+        <button class="btn" type="submit" id="salvar">salvar</button>
+        <button class="btn" type="button" id="cancelar">cancelar</button>
+      </div>
+    </div>
+  </form>
+</dialog>
+
+<script>
+// Endereço da API. Relativo funciona quando o Django serve esta página.
+const API = "/api/lps/";
+
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const norm = (s) => String(s ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
+let discos = [];
+const filtro = { q: "", genero: "", decada: null };
+const ordem = { k: "i", dir: 1 };
+
+function normalizar(d, i) {
+  return {
+    i: i + 1,
+    id: d.id ?? d.pk ?? null,
+    nome: d.Nome ?? d.nome ?? "",
+    artista: d.Artista ?? d.artista ?? "",
+    genero: d["Gênero"] ?? d["Genêro"] ?? d.genero ?? "",
+    faixas: d.Faixas ?? d.faixas ?? null,
+    pais: d["País"] ?? d.pais ?? "",
+    ano: d["Lançamento"] ?? d.lancamento ?? null,
+  };
+}
+const tokens = (g) => g.split("/").map((x) => x.trim()).filter(Boolean);
+
+async function carregar() {
+  let url = API;
+  const todos = [];
+  while (url) {
+    const r = await fetch(url, { headers: { Accept: "application/json" } });
+    if (!r.ok) throw new Error("HTTP " + r.status);
+    const data = await r.json();
+    const lista = Array.isArray(data) ? data : data.results;
+    todos.push(...lista);
+    url = Array.isArray(data) ? null : data.next;
+  }
+  return todos.map(normalizar);
+}
+
+function filtrados() {
+  const termo = norm(filtro.q.trim());
+  const lista = discos.filter((d) => {
+    if (filtro.genero && !tokens(d.genero).includes(filtro.genero)) return false;
+    if (filtro.decada !== null && (d.ano === null || Math.floor(d.ano / 10) * 10 !== filtro.decada)) return false;
+    return !termo || norm(d.nome + " " + d.artista + " " + d.pais).includes(termo);
+  });
+  const k = ordem.k;
+  lista.sort((a, b) => {
+    const x = a[k], y = b[k];
+    let c;
+    if (typeof x === "number" || typeof y === "number") c = (x ?? -1) - (y ?? -1);
+    else c = String(x).localeCompare(String(y), "pt");
+    return (c || a.i - b.i) * ordem.dir;
+  });
+  return lista;
+}
+
+function menus() {
+  const g = {};
+  discos.forEach((d) => tokens(d.genero).forEach((t) => { g[t] = (g[t] || 0) + 1; }));
+  const nomes = Object.keys(g).sort((a, b) => g[b] - g[a] || a.localeCompare(b, "pt"));
+  $("generos").innerHTML = nomes.map((n) =>
+    '<li><button class="lnk' + (filtro.genero === n ? " on" : "") + '" data-g="' + esc(n) + '">&raquo; ' + esc(n) + '</button> <span class="n">(' + g[n] + ')</span></li>').join("");
+
+  const dec = {};
+  discos.forEach((d) => { if (d.ano !== null) { const k = Math.floor(d.ano / 10) * 10; dec[k] = (dec[k] || 0) + 1; } });
+  $("decadas").innerHTML = Object.keys(dec).sort().map((k) =>
+    '<li><button class="lnk' + (filtro.decada === +k ? " on" : "") + '" data-d="' + k + '">&raquo; anos ' + k + '</button> <span class="n">(' + dec[k] + ')</span></li>').join("") +
+    ((filtro.genero || filtro.decada !== null) ? '<li><button class="lnk limpar" id="limpar">[x] limpar filtros</button></li>' : "");
+}
+
+function render() {
+  const t0 = performance.now();
+  const lista = filtrados();
+  $("rows").innerHTML = lista.map((d) =>
+    '<tr data-i="' + d.i + '"><td class="num">' + d.i + '</td>' +
+    '<td class="t">' + esc(d.nome) + (d.ano >= 2025 ? ' <span class="new">NEW!</span>' : "") + '</td>' +
+    '<td>' + esc(d.artista) + '</td><td>' + esc(d.genero) + '</td><td>' + esc(d.pais) + '</td>' +
+    '<td class="ano">' + esc(d.ano ?? "?") + '</td><td class="num">' + esc(d.faixas ?? "?") + '</td>' +
+    '<td class="acoes"><button class="mini" data-edit="' + d.i + '">editar</button> <button class="mini del" data-del="' + d.i + '" aria-label="apagar ' + esc(d.nome) + '">apagar</button></td></tr>').join("");
+  const vz = $("vazio");
+  vz.hidden = lista.length > 0;
+  vz.textContent = "0 registros encontrados. tente outra busca, camarada.";
+  const ms = (performance.now() - t0).toFixed(1);
+  $("stat").textContent = "exibindo " + lista.length + " de " + discos.length + " registros (consulta em " + ms + " ms)";
+  document.querySelectorAll("th .lnk").forEach((b) => {
+    const base = b.dataset.base || (b.dataset.base = b.textContent);
+    b.textContent = base + (b.dataset.k === ordem.k ? (ordem.dir === 1 ? " ▲" : " ▼") : "");
+  });
+  menus();
+}
+
+$("q").addEventListener("input", (e) => { filtro.q = e.target.value; render(); });
+document.addEventListener("click", (e) => {
+  const b = e.target.closest("button");
+  if (!b) return;
+  if (b.dataset.g !== undefined) { filtro.genero = filtro.genero === b.dataset.g ? "" : b.dataset.g; render(); }
+  else if (b.dataset.d !== undefined) { filtro.decada = filtro.decada === +b.dataset.d ? null : +b.dataset.d; render(); }
+  else if (b.id === "limpar") { filtro.genero = ""; filtro.decada = null; render(); }
+  else if (b.id === "novo") abrir(null);
+  else if (b.dataset.edit !== undefined) { const d = achar(b.dataset.edit); if (d) abrir(d); }
+  else if (b.dataset.del !== undefined) { const d = achar(b.dataset.del); if (d) apagar(d); }
+  else if (b.dataset.k) {
+    if (ordem.k === b.dataset.k) ordem.dir *= -1; else { ordem.k = b.dataset.k; ordem.dir = 1; }
+    render();
+  }
+});
+$("rand").addEventListener("click", () => {
+  const lista = filtrados();
+  if (!lista.length) return;
+  const d = lista[Math.floor(Math.random() * lista.length)];
+  const tr = document.querySelector('tr[data-i="' + d.i + '"]');
+  if (!tr) return;
+  tr.scrollIntoView({ block: "center", behavior: "smooth" });
+  tr.classList.remove("flash"); void tr.offsetWidth; tr.classList.add("flash");
+});
+
+const achar = (i) => discos.find((d) => d.i === +i);
+const csrf = () => (document.cookie.match(/(?:^|; )csrftoken=([^;]*)/) || [])[1] || "";
+const dlg = $("dlg"), form = $("form");
+let editando = null;
+
+function aviso(msg, erro) {
+  const a = $("aviso");
+  a.textContent = msg;
+  a.className = "aviso" + (erro ? " erro" : "");
+  a.hidden = false;
+  clearTimeout(aviso.t);
+  aviso.t = setTimeout(() => { a.hidden = true; }, 6000);
+}
+
+function semId() {
+  aviso("a API não devolveu o campo id. inclua 'id' em fields no serializer.", true);
+}
+
+function abrir(d) {
+  if (d && d.id === null) return semId();
+  editando = d;
+  const v = form.elements;
+  form.reset();
+  $("erros").hidden = true;
+  $("dtitulo").textContent = d ? "editar disco" : "novo disco";
+  if (d) {
+    v.nome.value = d.nome; v.artista.value = d.artista; v.genero.value = d.genero;
+    v.pais.value = d.pais; v.ano.value = d.ano ?? ""; v.faixas.value = d.faixas ?? "";
+  }
+  dlg.showModal();
+  v.nome.focus();
+}
+
+function mostrarErros(linhas) {
+  const e = $("erros");
+  e.innerHTML = linhas.map(esc).join("<br>");
+  e.hidden = false;
+}
+
+async function resumoErro(r) {
+  let corpo = null;
+  try { corpo = await r.json(); } catch (_) { /* sem json */ }
+  if (corpo && typeof corpo === "object") {
+    const linhas = Object.entries(corpo).map(([k, m]) => k + ": " + (Array.isArray(m) ? m.join(" ") : m));
+    if (linhas.length) return linhas;
+  }
+  if (r.status === 403) return ["erro 403: acesso negado. se estiver logado no /admin, saia da conta e tente de novo."];
+  return ["erro " + r.status + " ao falar com a API."];
+}
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+  const v = form.elements;
+  const campos = [v.nome, v.artista, v.genero, v.pais, v.ano, v.faixas];
+  if (campos.some((c) => !c.value.trim())) return mostrarErros(["preencha todos os campos."]);
+  const corpo = {
+    Nome: v.nome.value.trim(), Artista: v.artista.value.trim(),
+    "Gênero": v.genero.value.trim(), "País": v.pais.value.trim(),
+    Faixas: +v.faixas.value, "Lançamento": +v.ano.value,
+  };
+  const btn = $("salvar");
+  btn.disabled = true;
+  try {
+    const r = await fetch(editando ? API + editando.id + "/" : API, {
+      method: editando ? "PATCH" : "POST",
+      headers: { "Content-Type": "application/json", "Accept": "application/json", "X-CSRFToken": csrf() },
+      body: JSON.stringify(corpo),
+    });
+    if (!r.ok) return mostrarErros(await resumoErro(r));
+    dlg.close();
+    await recarregar();
+    aviso(editando ? "disco atualizado com sucesso!" : "disco adicionado ao acervo!");
+  } catch (err) {
+    mostrarErros(["não consegui falar com a API: " + err.message]);
+  } finally {
+    btn.disabled = false;
+  }
+});
+$("cancelar").addEventListener("click", () => dlg.close());
+
+async function apagar(d) {
+  if (d.id === null) return semId();
+  if (!confirm('apagar "' + d.nome + '" de ' + d.artista + '?\nnão tem volta, camarada.')) return;
+  try {
+    const r = await fetch(API + d.id + "/", { method: "DELETE", headers: { "X-CSRFToken": csrf() } });
+    if (!r.ok) return aviso((await resumoErro(r)).join(" "), true);
+    await recarregar();
+    aviso('"' + d.nome + '" foi pro lixo.');
+  } catch (err) {
+    aviso("não consegui falar com a API: " + err.message, true);
+  }
+}
+
+function aplicar(lista) {
+  discos = lista;
+  const artistas = new Set(discos.map((d) => d.artista)).size;
+  $("mq").textContent = "*** bem-vindo a DISCOGAMIA *** " + discos.length + " discos de " + artistas + " artistas *** ouça alto, ouça sozinho *** melhor visualizado no escuro *** não esqueça de assinar o livro de visitas (quebrado) *** ";
+  $("cont").innerHTML = String(discos.length).padStart(6, "0").split("").map((c) => "<i>" + c + "</i>").join("");
+  render();
+}
+async function recarregar() { aplicar(await carregar()); }
+
+carregar().then(aplicar).catch((err) => {
+  $("stat").textContent = "ERRO FATAL: " + err.message;
+  $("vazio").hidden = false;
+  $("vazio").innerHTML = "não consegui falar com a API.<br>confira se o servidor está rodando e se esta página abre pelo Django (http://127.0.0.1:8000/), e não direto pelo arquivo.";
+  $("generos").innerHTML = "<li>sem dados</li>";
+  $("decadas").innerHTML = "<li>sem dados</li>";
+});
+</script>
+</body>
+</html>
